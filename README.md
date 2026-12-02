@@ -1,4 +1,4 @@
-# 🏥 HealthMate AI — Intelligent Healthcare & Medical Report Analysis Platform
+# HealthMate AI — Intelligent Healthcare & Medical Report Analysis Platform
 
 <div align="center">
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **HealthMate AI** addresses one of the most critical challenges in modern patient healthcare: **medical report incomprehensibility**. Diagnostic lab reports (CBC, Lipid profiles, LFTs, Kidney function tests, X-rays, Ultrasounds, MRIs, and CT scans) are filled with complex clinical terminology that often causes confusion, misinterpretation, and anxiety for patients.
 
@@ -39,39 +39,39 @@ Powered by **Google Gemini 2.5 Flash**, HealthMate bridges this gap by transform
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-- 📑 **Multi-Modal Medical Report Analysis**:
+- **Multi-Modal Medical Report Analysis**:
   - Upload PDF files or high-resolution images (Lab reports, X-rays, CT/MRI scans, Prescriptions).
   - Multi-modal extraction powered by Google Gemini 2.5 Flash (`@google/genai`) with structured JSON parsing.
   - Zero hallucination guardrails: strictly processes visible diagnostic data.
   - Generates dual-language explanations: **English** + **Roman Urdu**.
   - Suggests 3 targeted questions to ask your doctor during your next appointment.
 
-- 📈 **Vital Signs Tracking & Monitoring**:
+- **Vital Signs Tracking & Monitoring**:
   - Record Blood Pressure (Systolic / Diastolic), Blood Sugar / Glucose levels, and Weight.
   - Chronological history with interactive cards, timestamps, and doctor notes.
 
-- 💡 **AI Health Insights & Analytics**:
+- **AI Health Insights & Analytics**:
   - Synthesizes recorded vitals and medical report history to highlight health patterns, potential risk factors, and lifestyle suggestions.
 
-- 🔐 **Robust Authentication & Security**:
+- **Robust Authentication & Security**:
   - Secure registration and login using JWT stored in HTTP-only cookies.
   - Password hashing with `bcrypt`.
   - Email verification with 6-digit OTP powered by `Nodemailer` and responsive Handlebars templates.
   - Secure Forgot Password and OTP reset workflow.
 
-- 👤 **Patient Health Profile**:
+- **Patient Health Profile**:
   - Manage personal details, blood group, emergency contacts, and medical history.
   - Profile avatar upload with Cloudinary integration.
 
-- 🎨 **Modern Responsive UI / UX**:
+- **Modern Responsive UI / UX**:
   - Built with **Next.js 16 (App Router)**, **React 19**, and **Tailwind CSS v4**.
   - Animated ECG heart-pulse visualization, responsive layouts, SweetAlert2 modals, and toast notifications.
 
 ---
 
-## 📸 Application Preview
+## Application Preview
 
 <br />
 
@@ -152,7 +152,7 @@ Powered by **Google Gemini 2.5 Flash**, HealthMate bridges this gap by transform
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### **Frontend**
 | Technology | Version | Purpose |
@@ -181,7 +181,7 @@ Powered by **Google Gemini 2.5 Flash**, HealthMate bridges this gap by transform
 
 ---
 
-## 🧠 How Gemini AI Integration Works
+## How Gemini AI Integration Works
 
 ```
    [User Uploads PDF / Image]
@@ -214,7 +214,7 @@ Powered by **Google Gemini 2.5 Flash**, HealthMate bridges this gap by transform
 
 ---
 
-## 📁 Project Directory Structure
+## Project Directory Structure
 
 ```text
 HealthMate-Ai-Integration/
@@ -259,7 +259,7 @@ HealthMate-Ai-Integration/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (`v18+` recommended)
@@ -271,8 +271,8 @@ HealthMate-Ai-Integration/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/HealthMate-Ai-Integration.git
-cd HealthMate-Ai-Integration
+git clone https://github.com/shbzkhan/healthmate.git
+cd healthmate
 ```
 
 ---
@@ -334,9 +334,9 @@ cd HealthMate-Ai-Integration
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
-### 🔐 Authentication (`/auth`)
+### Authentication (`/auth`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `POST` | `/auth/register` | Register new user & dispatch email OTP |
@@ -347,7 +347,7 @@ cd HealthMate-Ai-Integration
 | `POST` | `/auth/reset-password` | Set new password with verified OTP |
 | `GET`  | `/auth/me` | Fetch currently logged-in user profile |
 
-### 📄 Medical Reports (`/report`)
+### Medical Reports (`/report`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `POST` | `/report/upload` | Upload report (PDF/Image) & trigger Gemini AI analysis |
@@ -356,14 +356,14 @@ cd HealthMate-Ai-Integration
 | `DELETE`| `/report/:id` | Remove report from database and Cloudinary |
 | `GET`  | `/report/insights` | Aggregate insights across all user reports |
 
-### 🩺 Vital Signs (`/vitals`)
+### Vital Signs (`/vitals`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `POST` | `/vitals/add` | Log Blood Pressure, Sugar, Weight, and notes |
 | `GET`  | `/vitals/all` | Fetch historical vital logs |
 | `DELETE`| `/vitals/:id` | Delete a specific vital entry |
 
-### 👤 Profile (`/profile`)
+### Profile (`/profile`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `GET`  | `/profile` | Retrieve user health profile |
@@ -372,10 +372,5 @@ cd HealthMate-Ai-Integration
 
 ---
 
-## 🤝 Contributing
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/your-username/HealthMate-Ai-Integration/issues).
-
----
-
-## 📜 License
+## License
 This project is licensed under the **ISC License**.
